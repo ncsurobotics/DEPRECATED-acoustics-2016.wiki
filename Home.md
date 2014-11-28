@@ -5,4 +5,5 @@ General resources
 
 Tutorials
 * GPIO: [1](https://github.com/ncsurobotics/acoustics/wiki/Beaglebone-Black-GPIO-Using-SysFS), 
+* Device Tree Overlay: [1](http://elinux.org/EBC_Exercise_11a_Device_Trees),
 
