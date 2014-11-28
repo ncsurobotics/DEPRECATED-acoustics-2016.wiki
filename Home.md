@@ -4,6 +4,7 @@ General resources
 * [AM335x Technical Reference Manual](http://www.ti.com/lit/ug/spruh73k/spruh73k.pdf)
 
 Tutorials
-* GPIO: [1](https://github.com/ncsurobotics/acoustics/wiki/Beaglebone-Black-GPIO-Using-SysFS), 
+* GPIO: [1](https://github.com/ncsurobotics/acoustics/wiki/Beaglebone-Black-GPIO-Using-SysFS),
+* PWM: [1](http://kilobaser.com/blog/2014-07-15-beaglebone-black-gpios),
 * Device Tree Overlay: [1](http://elinux.org/EBC_Exercise_11a_Device_Trees),
 
