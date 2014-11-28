@@ -1,5 +1,5 @@
 # Beaglebone Black Control Reference
-BBB GPIO is typically controled within the /sys/class/gpio/ directory. For instance, when I want to do something withy the GPIO pins the first thing I might do is check the GPIO for any active pins:
+BBB GPIO is typically controled within the /sys/class/gpio/ directory. For instance, when wanting to do something with the GPIO pins, the first thing one might do is check the GPIO for any active pins:
 
     root@beaglebone:~# export GPIO=/sys/class/gpio/
     root@beaglebone:~# ls $GPIO -l
@@ -69,4 +69,4 @@ just keep in mind that pin 60 is still an output. we should go back in an reset 
     in
     root@beaglebone:~# echo 60 > $GPIO/unexport
 
-As an input, the controls for this pin are much the same. Simply apply the same concepts described above knowing that the pin is an input insted of an output, with  particular interest in the command `cat $GPIO/gpio60/value` to read the input.
+As an input, the controls for this pin are much the same. Simply apply the same concepts described above knowing that the pin is an input instead of an output, with  particular interest in the command `cat $GPIO/gpio60/value` to read the input.
