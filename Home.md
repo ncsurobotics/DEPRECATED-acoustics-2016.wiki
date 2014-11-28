@@ -1,5 +1,13 @@
 It help to have some basic familiarity with the BBB file structure while reading this guide. If you have trouble keeping up with which folders to navigate to, and/or write data to, refer to $THIS_PAGE.
 
+# Resouces
+General resources
+* [BBB System Reference Manual (Rev. C.1)](https://cdn.sparkfun.com/datasheets/Dev/Beagle/BBB_SRM_C.pdf)
+* [AM335x Technical Reference Manual](http://www.ti.com/lit/ug/spruh73k/spruh73k.pdf)
+
+Tutorials
+* GPIO: 
+
 # Beaglebone Black Control Reference
 BBB GPIO is typically controled within the /sys/class/gpio/ directory. For instance, when I want to do something withy the GPIO pins the first thing I might do is check the GPIO for any active pins:
 
