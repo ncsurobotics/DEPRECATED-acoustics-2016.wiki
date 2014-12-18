@@ -7,6 +7,8 @@ General resources
 
 PRUSS-ICSS
 * [TI Supported PRU Wiki Page](http://processors.wiki.ti.com/index.php/Category:PRU)
+  * [PRUSS User Guide/Wiki](http://processors.wiki.ti.com/index.php/Programmable_Realtime_Unit)
+  * [PRU Assembly Wiki](http://processors.wiki.ti.com/index.php/Programmable_Realtime_Unit_Software_Development)
   * [PRU Linux Application Loader Software Description](http://processors.wiki.ti.com/index.php/PRU_Linux_Application_Loader)
 
 Tutorials
