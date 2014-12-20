@@ -4,6 +4,7 @@ General resources
 * [AM3358 Product page](http://www.ti.com/product/am3358)
   * [AM335x Technical Reference Manual (Rev. K)](http://www.ti.com/lit/ug/spruh73k/spruh73k.pdf)
   * [AM335x Wiki Page](http://processors.wiki.ti.com/index.php/Sitara_AM335x_Portal)
+* [Guide to the UNIX file system](http://www.pathname.com/fhs/).
 
 PRUSS-ICSS
 * [TI Supported PRU Wiki Page](http://processors.wiki.ti.com/index.php/Category:PRU)
@@ -16,4 +17,3 @@ Tutorials
 * PWM: [1](http://kilobaser.com/blog/2014-07-15-beaglebone-black-gpios),
 * Device Tree Overlay: [1](http://elinux.org/EBC_Exercise_11a_Device_Trees),
 * PRUSS: [HelloWorld](http://mythopoeic.org/bbb-pru-minimal/)
-
