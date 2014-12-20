@@ -12,6 +12,9 @@ PRUSS-ICSS
   * [PRU Assembly Wiki](http://processors.wiki.ti.com/index.php/Programmable_Realtime_Unit_Software_Development)
   * [PRU Linux Application Loader Software Description](http://processors.wiki.ti.com/index.php/PRU_Linux_Application_Loader)
 
+PRU Libraries
+* [Libpruio](http://users.freebasic-portal.de/tjf/Projekte/libpruio/doc/html/index.html)
+
 Tutorials
 * GPIO: [1](https://github.com/ncsurobotics/acoustics/wiki/Beaglebone-Black-GPIO-Using-SysFS),
 * PWM: [1](http://kilobaser.com/blog/2014-07-15-beaglebone-black-gpios),
