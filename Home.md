@@ -21,4 +21,4 @@ Tutorials
 * PWM: [1](http://kilobaser.com/blog/2014-07-15-beaglebone-black-gpios),
 * Device Tree Overlay: [1](http://elinux.org/EBC_Exercise_11a_Device_Trees),
 * PRUSS: [HelloWorld](http://mythopoeic.org/bbb-pru-minimal/)
-* UART: [1](http://hipstercircuits.com/enable-serialuarttty-on-beaglebone-black/)
+* UART: [1](http://hipstercircuits.com/enable-serialuarttty-on-beaglebone-black/), [2](http://blog.pignology.net/2013/05/getting-uart2-devttyo1-working-on.html)
