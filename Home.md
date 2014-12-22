@@ -5,7 +5,7 @@ General resources
   * [AM335x Technical Reference Manual (Rev. K)](http://www.ti.com/lit/ug/spruh73k/spruh73k.pdf)
   * [AM335x Wiki Page](http://processors.wiki.ti.com/index.php/Sitara_AM335x_Portal)
 * [Guide to the UNIX file system](http://www.pathname.com/fhs/).
-* [BBB Expansion Header Interface Documentation](https://github.com/derekmolloy/boneDeviceTree/tree/master/docs)
+* BBB Expansion Header Interface Documentation: [P8](https://github.com/derekmolloy/boneDeviceTree/blob/master/docs/BeagleboneBlackP8HeaderTable.pdf?raw=true) and 
 
 PRUSS-ICSS
 * [TI Supported PRU Wiki Page](http://processors.wiki.ti.com/index.php/Category:PRU)
