@@ -13,6 +13,7 @@ PRUSS-ICSS
   * [PRU Assembly Wiki](http://processors.wiki.ti.com/index.php/Programmable_Realtime_Unit_Software_Development)
   * [PRU Linux Application Loader Software Description](http://processors.wiki.ti.com/index.php/PRU_Linux_Application_Loader)
 * [am335x PRU Reference Guide](https://github.com/beagleboard/am335x_pru_package/blob/master/am335xPruReferenceGuide.pdf?raw=true)
+* [PRU System Overview Power Point](http://processors.wiki.ti.com/images/1/18/PRUSS_Training_Slides.pdf)
 
 PRU Libraries
 * [Libpruio](http://users.freebasic-portal.de/tjf/Projekte/libpruio/doc/html/index.html)
