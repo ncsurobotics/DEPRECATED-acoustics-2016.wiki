@@ -17,6 +17,7 @@ PRUSS-ICSS
 
 PRU Libraries
 * [Libpruio](http://users.freebasic-portal.de/tjf/Projekte/libpruio/doc/html/index.html)
+* [Universal Device Tree](https://github.com/cdsteinkuehler/beaglebone-universal-io)
 
 Tutorials
 * GPIO: [1](https://github.com/ncsurobotics/acoustics/wiki/Beaglebone-Black-GPIO-Using-SysFS),
