@@ -24,3 +24,4 @@ Tutorials
 * Device Tree Overlay: [1](http://elinux.org/EBC_Exercise_11a_Device_Trees),
 * PRUSS: [HelloWorld](http://mythopoeic.org/bbb-pru-minimal/)
 * UART: [1](http://hipstercircuits.com/enable-serialuarttty-on-beaglebone-black/), [2](http://blog.pignology.net/2013/05/getting-uart2-devttyo1-working-on.html)
+* devmem2: [tutorial](http://dumb-looks-free.blogspot.com/2014/06/beaglebone-black-bbb-setting-gpio-pins.html). [source](http://www.lartmaker.nl/lartware/port/devmem2.c).
