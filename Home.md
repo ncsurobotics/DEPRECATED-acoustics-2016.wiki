@@ -7,6 +7,10 @@ General resources
 * [Guide to the UNIX file system](http://www.pathname.com/fhs/).
 * [BBB Expansion Header Interface Documentation](https://github.com/derekmolloy/boneDeviceTree/tree/master/docs): [P8](https://github.com/derekmolloy/boneDeviceTree/blob/master/docs/BeagleboneBlackP8HeaderTable.pdf?raw=true) and [P9](https://github.com/derekmolloy/boneDeviceTree/blob/master/docs/BeagleboneBlackP9HeaderTable.pdf?raw=true).
 
+HARDWARE
+* [Oshpark design rules](https://oshpark.com/guidelines).
+* [Advanced circuits design rules](http://ecee.colorado.edu/~ecen4610/wiki/index.php/Advanced_Circuits_Specifications)
+
 PRUSS-ICSS
 * [TI Supported PRU Wiki Page](http://processors.wiki.ti.com/index.php/Category:PRU)
   * [PRUSS User Guide/Wiki](http://processors.wiki.ti.com/index.php/Programmable_Realtime_Unit)
