@@ -33,3 +33,6 @@ Tutorials
 
 Linux Software
 * [BBB Linux Kernel](https://github.com/beagleboard/linux)
+
+Altium Design
+* [Altium 3D model editing](https://www.youtube.com/watch?v=xZMYsAZkSa8)
