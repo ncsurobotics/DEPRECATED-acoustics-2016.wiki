@@ -10,6 +10,9 @@ General resources
 HARDWARE
 * [Oshpark design rules](https://oshpark.com/guidelines).
 * [Advanced circuits design rules](http://ecee.colorado.edu/~ecen4610/wiki/index.php/Advanced_Circuits_Specifications)
+* [Manipulating Drill Files](http://www.reddit.com/r/electronics/comments/2rowxa/combining_kicad_drill_files_for_osh_park/)
+* [http://www.retinatronics.com/manufacturing-pcbs-with-osh-park/](Altium -> OSH PARK drill files )
+* [How to compile gerbers in altium](https://www.youtube.com/watch?v=1blle3X5Xvk)
 
 PRUSS-ICSS
 * [TI Supported PRU Wiki Page](http://processors.wiki.ti.com/index.php/Category:PRU)
