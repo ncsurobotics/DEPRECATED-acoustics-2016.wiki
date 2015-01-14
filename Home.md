@@ -1,4 +1,4 @@
-# Resources
+# BBB System Resources
 General resources
 * [BBB System Reference Manual (Rev. C.1)](https://cdn.sparkfun.com/datasheets/Dev/Beagle/BBB_SRM_C.pdf)
 * [AM3358 Product page](http://www.ti.com/product/am3358)
@@ -6,13 +6,6 @@ General resources
   * [AM335x Wiki Page](http://processors.wiki.ti.com/index.php/Sitara_AM335x_Portal)
 * [Guide to the UNIX file system](http://www.pathname.com/fhs/).
 * [BBB Expansion Header Interface Documentation](https://github.com/derekmolloy/boneDeviceTree/tree/master/docs): [P8](https://github.com/derekmolloy/boneDeviceTree/blob/master/docs/BeagleboneBlackP8HeaderTable.pdf?raw=true) and [P9](https://github.com/derekmolloy/boneDeviceTree/blob/master/docs/BeagleboneBlackP9HeaderTable.pdf?raw=true).
-
-HARDWARE
-* [Oshpark design rules](https://oshpark.com/guidelines).
-* [Advanced circuits design rules](http://ecee.colorado.edu/~ecen4610/wiki/index.php/Advanced_Circuits_Specifications)
-* [Manipulating Drill Files](http://www.reddit.com/r/electronics/comments/2rowxa/combining_kicad_drill_files_for_osh_park/)
-* [http://www.retinatronics.com/manufacturing-pcbs-with-osh-park/](Altium -> OSH PARK drill files )
-* [How to compile gerbers in altium](https://www.youtube.com/watch?v=1blle3X5Xvk)
 
 PRUSS-ICSS
 * [TI Supported PRU Wiki Page](http://processors.wiki.ti.com/index.php/Category:PRU)
@@ -39,3 +32,16 @@ Linux Software
 
 Altium Design
 * [Altium 3D model editing](https://www.youtube.com/watch?v=xZMYsAZkSa8)
+
+
+# Hardware Design resources
+* [Oshpark design rules](https://oshpark.com/guidelines).
+* [Advanced circuits design rules](http://ecee.colorado.edu/~ecen4610/wiki/index.php/Advanced_Circuits_Specifications)
+* [Manipulating Drill Files](http://www.reddit.com/r/electronics/comments/2rowxa/combining_kicad_drill_files_for_osh_park/)
+* [http://www.retinatronics.com/manufacturing-pcbs-with-osh-park/](Altium -> OSH PARK drill files )
+* [How to compile gerbers in altium](https://www.youtube.com/watch?v=1blle3X5Xvk)
+
+# Troubleshooting
+[SSH]: RSA host key for 192.168.7.2 has changed and you have requested strict checking.
+Host key verification failed.
+-- You got a new beaglebone, and this message shows up when you try to ssh into root@192.168.7.2. This tutorial shows how to get around that -> [http://mybeagleboneblackfindings.blogspot.com/](http://mybeagleboneblackfindings.blogspot.com/)
