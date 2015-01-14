@@ -42,6 +42,6 @@ Altium Design
 * [How to compile gerbers in altium](https://www.youtube.com/watch?v=1blle3X5Xvk)
 
 # Troubleshooting
-[SSH]: RSA host key for 192.168.7.2 has changed and you have requested strict checking.
+###[SSH]: RSA host key for 192.168.7.2 has changed and you have requested strict checking.
 Host key verification failed.
--- You got a new beaglebone, and this message shows up when you try to ssh into root@192.168.7.2. This tutorial shows how to get around that -> [http://mybeagleboneblackfindings.blogspot.com/](http://mybeagleboneblackfindings.blogspot.com/)
+You got a new beaglebone, and this message shows up when you try to ssh into root@192.168.7.2. This tutorial shows how to get around that -> [http://mybeagleboneblackfindings.blogspot.com/](http://mybeagleboneblackfindings.blogspot.com/)
