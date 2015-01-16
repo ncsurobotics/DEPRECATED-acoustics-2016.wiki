@@ -36,14 +36,14 @@ we see by checking out the direction file that it's currently in the input state
 
 To make this pin an output, we simply write "out" to this file:
 
-   root@beaglebone:~# echo "out" > $GPIO/gpio60/direction 
-   root@beaglebone:~# cat $GPIO/gpio60/direction 
-   out
+    root@beaglebone:~# echo "out" > $GPIO/gpio60/direction 
+    root@beaglebone:~# cat $GPIO/gpio60/direction 
+    out
 
 For the record, if you screw up the command, the BBB will let you know:
 
-   root@beaglebone:~# echo "outt" > $GPIO/gpio60/direction 
-   -bash: echo: write error: Invalid argument
+    root@beaglebone:~# echo "outt" > $GPIO/gpio60/direction 
+    -bash: echo: write error: Invalid argument
 
 Here's the process of setting pin 60 high, setting it low, and then disabling the pin:
 
