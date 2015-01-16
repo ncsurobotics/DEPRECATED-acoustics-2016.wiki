@@ -1,3 +1,5 @@
+NOTE: SSH login info (for the lab BBB) can be found on the acoustics page of the URC's wiki site.
+
 # BBB System Resources
 General resources
 * [BBB System Reference Manual (Rev. C.1)](https://cdn.sparkfun.com/datasheets/Dev/Beagle/BBB_SRM_C.pdf)
