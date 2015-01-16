@@ -34,7 +34,7 @@ we see by checking out the direction file that it's currently in the input state
     root@beaglebone:~# cat $GPIO/gpio60/direction 
     in
 
-Tm make this pin an output, we simply write "out" to this file:
+To make this pin an output, we simply write "out" to this file:
 
    root@beaglebone:~# echo "out" > $GPIO/gpio60/direction 
    root@beaglebone:~# cat $GPIO/gpio60/direction 
