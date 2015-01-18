@@ -46,3 +46,7 @@ Altium Design
 # Troubleshooting
 ###[SSH]: RSA host key for 192.168.7.2 has changed and you have requested strict checking. Host key verification failed.
 You got a new beaglebone, and this message shows up when you try to ssh into root@192.168.7.2. This tutorial shows how to get around that -> [http://mybeagleboneblackfindings.blogspot.com/](http://mybeagleboneblackfindings.blogspot.com/)
+
+###After reboot, trying to ssh in the beaglebone results in failure. ssh -p 22054 root@<IP-Addr>... ssh: connect to host <IP-Addr> port 22054: Connection refused
+
+Not exactly sure what causes this. [This post](https://groups.google.com/forum/#!topic/beagleboard/6liMciMFC6A) give a fix though.
