@@ -1,5 +1,8 @@
 NOTE: SSH login info (for the lab BBB) can be found on the acoustics page of the URC's wiki site.
 
+# Write-ups
+[First Test](http://54.186.79.139/wordpress/beaglebone-black-underwater-acoustics-system-part-1/)
+
 # BBB System Resources
 General resources
 * [BBB System Reference Manual (Rev. C.1)](https://cdn.sparkfun.com/datasheets/Dev/Beagle/BBB_SRM_C.pdf)
