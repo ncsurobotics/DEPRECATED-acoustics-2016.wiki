@@ -7,7 +7,7 @@ NOTE: SSH login info (for the lab BBB) can be found on the acoustics page of the
 General resources
 * [BBB System Reference Manual (Rev. C.1)](https://cdn.sparkfun.com/datasheets/Dev/Beagle/BBB_SRM_C.pdf)
 * [AM3358 Product page](http://www.ti.com/product/am3358)
-  * [AM335x Technical Reference Manual (Rev. K)](http://www.ti.com/lit/ug/spruh73k/spruh73k.pdf)
+  * [AM335x Technical Reference Manual (Rev. L)](http://www.ti.com/lit/pdf/spruh73)
   * [AM335x Wiki Page](http://processors.wiki.ti.com/index.php/Sitara_AM335x_Portal)
 * [Guide to the UNIX file system](http://www.pathname.com/fhs/).
 * [BBB Expansion Header Interface Documentation](https://github.com/derekmolloy/boneDeviceTree/tree/master/docs): [P8](https://github.com/derekmolloy/boneDeviceTree/blob/master/docs/BeagleboneBlackP8HeaderTable.pdf?raw=true) and [P9](https://github.com/derekmolloy/boneDeviceTree/blob/master/docs/BeagleboneBlackP9HeaderTable.pdf?raw=true).
