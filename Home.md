@@ -1,8 +1,9 @@
 NOTE: SSH login info (for the lab BBB) can be found on the acoustics page of the URC's wiki site.
 
 # Navigation
-Core code
-* [ADC.py]
+User's guides
+* [ADC.py](https://github.com/ncsurobotics/acoustics/wiki/Acoustics-Users-Guide)  
+
 Testing
 * [First Test](http://54.186.79.139/wordpress/beaglebone-black-underwater-acoustics-system-part-1/)
 
