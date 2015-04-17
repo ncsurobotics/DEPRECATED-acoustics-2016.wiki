@@ -8,7 +8,7 @@ ADC.py contains a class titled ADS7865, which is meant to act as the interface b
     ADC.Ready_PRUSS_For_Burst()
     y = ADC.Burst()
 
-There are several other functions within the ADS7865 class that may be of interests to us, but for now
+There are several other functions within the ADS7865 class that may be of interests to us, they are detailed in the next section below.  
 ## ADC.py
 ADC.py currently contains only one class, ADS7865, which allows the user to instantiate an object representing the system ADS7865, an analog to digital converter IC by Texas Instruments. The object incorporates attributes relating to ADC's config, and function for changing the config as well as functions for collecting a string of samples in realtime.  
 ### Classes
