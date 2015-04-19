@@ -1,4 +1,4 @@
-### Introduction
+# Introduction
 ADC.py contains a class titled ADS7865, which is meant to act as the interface between the user and the ADC on the circuit board. The minimum amount of code to collect a sequence of hydrophone data is shown below
 
 
@@ -9,11 +9,11 @@ ADC.py contains a class titled ADS7865, which is meant to act as the interface b
     y = ADC.Burst()
 
 There are several other functions within the ADS7865 class that may be of interests to us, and they are detailed in the next section below.  
-## ADC.py
+# ADC.py
 ADC.py currently contains only one class, ADS7865, which allows the user to instantiate an object representing the system ADS7865, an analog to digital converter IC by Texas Instruments. The object incorporates attributes relating to ADC's config, and functions for changing the config as well as functions for collecting a string of samples in realtime.  
-### Classes
+## Classes
 #### Ready_PRUSS_For_Burst(self, CR=None):
-Uploads code to the PRUs such that they are ready to begin collecting samples at any moment. CR (Conversion Rate) is an optional argument that allows the user to overwrite whatever value for conversion rate ADS7865 already has and it will update the self.convRate attribute. Omitting an argument for CR basically tell the program to use whatever is stored in self.convRate as the conversion rate.
+Uploads code to the PRUs such that they are ready to begin collecting samples at any moment. CR (Conversion Rate) is an optional argument that allows the user to overwrite whatever value for conversion rate ADS7865 already has and it will update the self.convRate attribute. Omitting an argument for CR basically tells the program to use whatever is stored in self.convRate as the conversion rate.
 
 #### Burst(self, length=None, n_channels=None, raw=None, fmt_volts=1):
 Loads and runs assembly code for collecting a sequence of samples from the ADC.
