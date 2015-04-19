@@ -53,7 +53,7 @@ Disables control of the ADC.
 Reads the sequence register of the ADC <!---Must reference datasheet--> and prints the resulting 12 bit binary word.
 
 #### Read_Dac(self):
-Reads the ADC's internal DAC/reference register and prints the resulting 12 bit binary word along with the physical real world voltage it represents. It also updates several internal attributes important to an accurate ADC measurement. Consulting the following equation:  
+Reads the ADC's internal DAC/reference register and prints the resulting 12 bit binary word along with the physical real world voltage it represents. It also updates several internal attributes important to an accurate ADC measurement. Consulting the following equation that is true for all n-bit ADCs:  
 
 ![ADC equation](http://latex.codecogs.com/gif.latex?%5Cfrac%7BCode%5C_Vout%7D%7BV_%7Bin.ADC%7D%7D%20%3D%20%5Cfrac%7B2%5En%7D%7BV_%7Bref%7D%7D)  
 
