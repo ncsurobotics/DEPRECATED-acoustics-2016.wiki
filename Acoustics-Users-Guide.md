@@ -55,7 +55,7 @@ Reads the sequence register of the ADC <!---Must reference datasheet--> and prin
 #### Read_Dac(self):
 Reads the ADC's internal DAC/reference register and prints the resulting 12 bit binary word along with the physical real world voltage it represents. It also updates several internal attributes important to an accurate ADC measurement. Consulting the following equation that is true for all n-bit ADCs:  
 
-![ADC equation](http://latex.codecogs.com/gif.latex?%5Cfrac%7BCode%5C_Vout%7D%7BV_%7Bin.ADC%7D%7D%20%3D%20%5Cfrac%7B2%5En%7D%7BV_%7Bref%7D%7D)  
+![ADC equation](http://latex.codecogs.com/gif.latex?%5Cfrac%7BCode%5C_Vout%7D%7BV_%7Bin.ADC%7D%7D%20%3D%20%5Cfrac%7B2%5En%7D%7BV_%7Bref%7D%7D%5C%20%5Cleft%20%5B%5Cfrac%7Bbits%7D%7Bvolt%7D%20%5Cright%20%5D)  
 
 the voltage printed in Read_Dac(...) represents Vref in our system.
 
