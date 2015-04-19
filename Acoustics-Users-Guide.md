@@ -40,5 +40,24 @@ Method that allows the user directly configure the ADC sequence register. Below 
 1. 0a/0b -> 1a/1b in FIFO style
 1. 1a/1b -> 0a/0b in FIFO style
 
+#### Config(self, cmd_list):
+Method that takes a list of hex values (cmd_list) and bitbangs the ADC accordingly. User may refer to the ADS7865 datasheet for an explanation of what these hex values actually mean.
+
+#### Update_SR(self, SR):
+Updates the sampling rate of the ADC to have float(SR) samples per second.  
+
 #### Close(self):
 Disables control of the ADC.
+
+#### Read_Seq(self):
+Reads the sequence register of the ADC <!---Must reference datasheet--> and prints the resulting 12 bit binary word.
+
+#### Read_Dac(self):
+Reads the ADC's internal DAC/reference register and prints the resulting 12 bit binary word along with the physical real world voltage it represents. It also updates several internal attributes important to an accurate ADC measurement. Consulting the following equation:  
+
+![ADC equation](http://latex.codecogs.com/gif.latex?%5Cfrac%7BCode%5C_Vout%7D%7BV_%7Bin.ADC%7D%7D%20%3D%20%5Cfrac%7B2%5En%7D%7BV_%7Bref%7D%7D)  
+
+the voltage printed in Read_Dac(...) represents Vref in our system.
+
+#### Generate_Matching_Time_Array(self, M):
+For plotting signals in the time domain, this function Looks at it's sampling parameters, and generate a numpy array of length M to corresponds with M samples of data per channel
