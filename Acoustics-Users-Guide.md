@@ -50,7 +50,39 @@ Updates the sampling rate of the ADC to have float(SR) samples per second.
 Disables control of the ADC.
 
 #### Read_Seq(self):
-Reads the sequence register of the ADC <!---Must reference datasheet--> and prints the resulting 12 bit binary word.
+Reads the sequence register of the ADC and prints the resulting 12 bit binary word. Refer table 9 through 13 in the [ADS7865 Datasheet](http://www.ti.com/lit/ds/sbas441c/sbas441c.pdf) for information on how to interpret that 12 bit binary for. For the sake of example, 
+    
+    >> ADS7865.Read_Seq()
+    ADS7865: Databus cmd 000100000110 has been sent.
+    Config of sequencer: 001000110001
+
+The 001000110001 output means that
+* There will be an individual BUSY and CONST' signal on each conversion
+* The sequencer has a length of 2... meaning that there will be 2 conversion per sequence.
+* Conversion 1 will be on (differential) channels CHA0 and CHB0.
+* Conversion 2 will be on (differential) channels CHA1 and CHB1.
+* The sequence Position/Head is currently on conversion 1.
+
+Let's do another example
+
+    >> ADS7865.Read_Seq()
+    ADS7865: Databus cmd 000100000110 has been sent.
+    Config of sequencer: 000000000001
+
+The output 000000000001 means that the sequencer is not activated.
+
+And one more example
+
+    >> ADS7865.Read_Seq()
+    ADS7865: Databus cmd 000100000110 has been sent.
+    Config of sequencer: 001011000001
+
+The 001011000001 output means that
+* There will be an individual BUSY and CONST' signal on each conversion
+* The sequencer has a length of 2... meaning that there will be 2 conversion per sequence.
+* Conversion 1 will be on (differential) channels CHA1 and CHB1.
+* Conversion 2 will be on (differential) channels CHA0 and CHB0.
+* The sequence Position/Head is currently on conversion 1.
 
 #### Read_Dac(self):
 Reads the ADC's internal DAC/reference register and prints the resulting 12 bit binary word along with the physical real world voltage it represents. It also updates several internal attributes important to an accurate ADC measurement. Consulting the following equation that is true for all n-bit ADCs:  
