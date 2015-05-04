@@ -25,10 +25,10 @@ Loads and runs assembly code for collecting a sequence of samples from the ADC.
 * _raw_ : Boolean value dictating the datatype of the return value. Setting this to true causes the function to return integer equivalents of a 12bit unsigned number for each sample point. Otherwise, the default false will cause the function to return 12bit 2's complement numbers for each sample point.  
 * _fmt_volts_ : boolean value, where a True (default) specifies that the user wishes to convert the ADC's 2's complement values into physical voltage values.
 
-#### adc_Status(self)
+#### adc_status(self)
 Prints some information regarding the ADC's current status.
 
-#### sw_Reset(self):
+#### sw_reset(self):
 Resets the ADC to it's initial configuration.
 
 #### ez_config(self, sel=None):
