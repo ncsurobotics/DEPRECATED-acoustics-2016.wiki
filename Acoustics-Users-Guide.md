@@ -3,12 +3,13 @@ ADC.py contains a class titled ADS7865, which is meant to act as the interface b
 
 
     from ADC import ADS7865
-    ADC = ADS7865()
-    ADC.preset(0) #Jump to a preset configuration of the ADC
-    ADC.Ready_PRUSS_For_Burst()
-    y = ADC.Burst()
+    adc = ADS7865()
+    adc.preset(0) # Jump to a preset configuration of the ADC
+    adc.ready_pruss_for_burst()
+    y = adc.burst()
 
 There are several other functions within the ADS7865 class that may be of interests to us, and they are detailed in the next section below.  
+
 # ADC.py
 ADC.py currently contains only one class, ADS7865, which allows the user to instantiate an object representing the system ADS7865, an analog to digital converter IC by Texas Instruments. The object incorporates attributes relating to ADC's config, and functions for changing the config as well as functions for collecting a string of samples in realtime.  
 
