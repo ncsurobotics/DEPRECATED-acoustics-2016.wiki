@@ -6,7 +6,7 @@ Tip: Go to the AM33xx processor datasheet, and ctrl-f "OCP".
 * ([AM33xx, p206](http://www.ti.com/lit/ug/spruh73l/spruh73l.pdf#page=206)) This page has a few words about OCP. General takeaway here is
  * The PRU-ICSS can access the external memory map via the OCP master port, starting address being 0x0008_0000. In other words, the following pru instruction will read data from system memory:
 
-    MOV  R4, 0x00080000
+    MOV  R4, 0x00080000  
     LBBO R0,R4,0,4
 
 * ([AM33xx TRM,  p427](http://www.ti.com/lit/ug/spruh73l/spruh73l.pdf#page=427)) Table 4-207 shows the location of the syscfg register.
