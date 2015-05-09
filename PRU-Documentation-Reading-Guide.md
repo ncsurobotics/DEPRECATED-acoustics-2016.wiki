@@ -20,3 +20,4 @@ There's lot's of other things that use OCP that documentation goes into detail a
     SBCO r0, C4, 4, 4       // Writes change to SYSCFG register
 
 * For the record, [here's some data on read times for the PRU-ICSS](https://groups.google.com/forum/#!topic/beagleboard/6tZfe7kBEOw).
+* (AM33xx, p1468) Section 10 of the TRM has info discerning the L3 data path against the L4 data path.
