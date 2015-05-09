@@ -25,3 +25,9 @@ There's lot's of other things that use OCP that documentation goes into detail a
 
 **PASM**  
 * ([PRU wiki, PASM](http://processors.wiki.ti.com/index.php/PASM_Tool)) Especially useful if you're trying to understand how compiling pasm code works.
+
+**Industrial Ethernet Peripheral (IEP)**  
+Since acoustics doesn't use anything from this peripheral, we'll just concern ourselves with figuring out what it is.
+* ([AM33xx TRM, p199](http://www.ti.com/lit/ug/spruh73l/spruh73l.pdf#page=199)) Figure 4-1 shows that the IEP is something internal to the PRU-ICSS.
+* ([AM33xx TRM, p200](http://www.ti.com/lit/ug/spruh73l/spruh73l.pdf#page=200)) Summary page of all PRU features. There's a little blurb about the IEP in there.
+* ([AM33xx TRM, p232](http://www.ti.com/lit/ug/spruh73l/spruh73l.pdf#page=232)) Summarizes all features of the IEP.
