@@ -21,3 +21,6 @@ There's lot's of other things that use OCP that documentation goes into detail a
 
 * For the record, [here's some data on read times for the PRU-ICSS](https://groups.google.com/forum/#!topic/beagleboard/6tZfe7kBEOw).
 * ([AM33xx TRM, p1468](http://www.ti.com/lit/ug/spruh73l/spruh73l.pdf#page=1468)) Section 10 of the TRM has info discerning the L3 data path against the L4 data path.
+
+**PASM**  
+* ([PRU wiki, PASM](http://processors.wiki.ti.com/index.php/PASM_Tool)) Especially useful if you're trying to understand how compiling pasm code works.
