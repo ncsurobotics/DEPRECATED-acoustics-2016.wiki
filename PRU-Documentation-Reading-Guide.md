@@ -18,3 +18,5 @@ There's lot's of other things that use OCP that documentation goes into detail a
     LBCO r0, C4, 4, 4       // Load SYSCFG register to r0
     CLR  r0, r0, 4	    // Clear bit 4. Essentially clears SYSCFG["OCP_ACTIVELOW"]
     SBCO r0, C4, 4, 4       // Writes change to SYSCFG register
+
+* For the record, [here's some data on read times for the PRU-ICSS](https://groups.google.com/forum/#!topic/beagleboard/6tZfe7kBEOw).
