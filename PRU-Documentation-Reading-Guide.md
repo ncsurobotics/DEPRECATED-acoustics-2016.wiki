@@ -10,6 +10,7 @@ Documentation on PRU can be a convoluted mess sometimes. Although this is maybe 
 
  * To access external addresses between 0x0 - 0x07FFFF, you must enable the -0x080000 offset feature via that CFG stuff.
 
+* ([AM33xx TRM, p209](http://www.ti.com/lit/ug/spruh73l/spruh73l.pdf#page=209)) Table 4-9 shows all config offsets. It also goes to show that the LBCO/SBCO instruction allows you to directly load/write from memory off a literal, rather than a register containing a literal.
 * ([AM33xx TRM,  p427](http://www.ti.com/lit/ug/spruh73l/spruh73l.pdf#page=427)) Table 4-207 shows the location of the syscfg register, where you might go that enable OCP for the PRUs.
 * ([AM33xx TRM, p429](http://www.ti.com/lit/ug/spruh73l/spruh73l.pdf#page=429)) Figure 4-202 and Table 4-209 actually describes the syscfg register.  
 
