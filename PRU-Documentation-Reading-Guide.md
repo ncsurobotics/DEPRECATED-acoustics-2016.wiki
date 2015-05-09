@@ -1,7 +1,6 @@
 Documentation on PRU can be a convoluted mess sometimes. Although this is maybe for good reason since functionality of the PRU is quite diverse, and it's worth knowing intricate details of the system. However, we can make things easier by streamlining a couple links.  
 
 **OCP**  
-Tip: Go to the AM33xx processor datasheet, and ctrl-f "OCP".  
 * ([AM33xx TRM, p199](http://www.ti.com/lit/ug/spruh73l/spruh73l.pdf#page=199)) Figure 4-1 shows how OCP tends to connect all elements of the PRU-ICSS to everything on the beaglebone.
 * ([AM33xx, p206](http://www.ti.com/lit/ug/spruh73l/spruh73l.pdf#page=206)) This page has a few words about OCP. The entire section of 4.3 is pretty interesting. General takeaway here is
  * The PRU-ICSS can access the external memory map via the OCP master port, starting address being 0x0008_0000. In other words, the following pru instruction will read data from system memory:
