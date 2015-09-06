@@ -61,4 +61,4 @@ Not exactly sure what causes this. [This post](https://groups.google.com/forum/#
 
 ###"echo: write error: File exists"
 
-This shows up whenever you/code tries to load any of the universal-BBB device tree overlays, but fails. One immediate cause of this failure is forgetting to disable the HDMI control as instructed in the project README in the root directory. The user should review these instructions, mount uEnv again, and verify that he has uncommented the correct line of code to disable the HDMI device. Be careful *not* to also disable the eMMC by mistake please.
+This shows up whenever you/code tries to load any of the universal-BBB device tree overlays, but fails. One immediate cause of this failure is forgetting to disable the HDMI control as instructed in the project README in the root directory. The user should review these instructions, mount uEnv again, and verify that he has uncommented the correct line of code to disable the HDMI device. Please, be careful **not** to also disable the eMMC by mistake.
