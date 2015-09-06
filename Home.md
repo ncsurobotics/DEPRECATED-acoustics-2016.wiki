@@ -58,3 +58,7 @@ You got a new beaglebone, and this message shows up when you try to ssh into roo
 ###After reboot, trying to ssh in the beaglebone results in failure. ssh -p 22054 root@<IP-Addr>... ssh: connect to host <IP-Addr> port 22054: Connection refused
 
 Not exactly sure what causes this. [This post](https://groups.google.com/forum/#!topic/beagleboard/6liMciMFC6A) give a fix though.
+
+###"echo: write error: File exists"
+
+This shows up whenever you/code tries to load any of the universal-BBB device tree overlays, but fails. One immediate cause of this failure is forgetting todisable the HDMI control as instructed in this project README in the root directory. The user should review these instructions, mount uEnv again, and verify that he has uncommented the correct line of code to disable the HDMI device. Be careful *not* to also disable the eMMC by mistake please.
