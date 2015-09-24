@@ -62,3 +62,19 @@ Not exactly sure what causes this. [This post](https://groups.google.com/forum/#
 ###"echo: write error: File exists"
 
 This shows up whenever you/code tries to load any of the universal-BBB device tree overlays, but fails. One immediate cause of this failure is forgetting to disable the HDMI control as instructed in the project README in the root directory. The user should review these instructions, mount uEnv again, and verify that he has uncommented the correct line of code to disable the HDMI device. Please, be careful **not** to also disable the eMMC by mistake.
+
+###Segmentation faults  
+getting...
+
+    ...
+    AM33XX
+    File bin/init0.bin open failed
+    Segmentation fault
+
+
+...means that the pru's .bin files haven't been compiled yet :(. Simply navigate to the <project_root>/pinger_finder/bbb/pru folder and run a "make all"
+
+    ...
+    root@beaglebone:~/projects/acoustics/pinger_finder/bbb/pru# make clean
+
+review the generated text from pasm, the compiler. If all messages here say "0 Error(s), 0 Warning(s)", you know you're good to go, and the segmentation fault error shouldn't show up again. Otherwise, there's probably an error in the pru code preventing it from compiling, which must be fixed, else the problem may persist.
