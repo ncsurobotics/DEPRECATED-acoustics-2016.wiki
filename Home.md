@@ -78,3 +78,21 @@ getting...
     root@beaglebone:~/projects/acoustics/pinger_finder/bbb/pru# make clean
 
 review the generated text from pasm, the compiler. If all messages here say "0 Error(s), 0 Warning(s)", you know you're good to go, and the segmentation fault error shouldn't show up again. Otherwise, there's probably an error in the pru code preventing it from compiling, which must be fixed, else the problem may persist.
+
+###Pins not modifyable
+if you see something like
+
+    ...
+    Pin is not modifyable: P8_27 lcd_vsync
+    Pin is not modifyable: P8_28 lcd_pclk
+    Pin is not modifyable: P8_29 lcd_hsync
+    Pin is not modifyable: P8_39 lcd_data6
+    Pin is not modifyable: P8_40 lcd_data7
+    Pin is not modifyable: P8_41 lcd_data4
+    Pin is not modifyable: P8_42 lcd_data5
+    Pin is not modifyable: P8_43 lcd_data2
+    Pin is not modifyable: P8_44 lcd_data3
+    Pin is not modifyable: P8_45 lcd_data0
+    Pin is not modifyable: P8_46 lcd_data1
+
+config-pin is thinks the HDMI cape is still active.
