@@ -95,4 +95,9 @@ if you see something like
     Pin is not modifyable: P8_45 lcd_data0
     Pin is not modifyable: P8_46 lcd_data1
 
-config-pin is thinks the HDMI cape is still active.
+config-pin is thinks the HDMI cape is still active. One suggestion is load the correct cape: cape-univ-hdmi
+
+    ...
+    config-pin overlay cape-univ-hdmi
+
+If that doesn't work, the other suggestion is to reinstall cdsteinkuehler's beaglebone-universal-io with the latest version, ensuring that "config-pin" get's overwritten with the latest version. It has been seen in the past that somehow we were running a version of config-pin predating 10/31/2014 even though the program was installed on the lab BBB in summer 2015. That old version predated anything having to do with accessing HDMI pins, so it was like HDMI pin control wasn't even supported.
