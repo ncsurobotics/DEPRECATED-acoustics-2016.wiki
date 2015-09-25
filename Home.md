@@ -100,4 +100,17 @@ config-pin is thinks the HDMI cape is still active. One suggestion is load the c
     ...
     config-pin overlay cape-univ-hdmi
 
-If that doesn't work, the other suggestion is to reinstall cdsteinkuehler's beaglebone-universal-io with the latest version, ensuring that "config-pin" get's overwritten with the latest version. It has been seen in the past that somehow we were running a version of config-pin predating 10/31/2014 even though the program was installed on the lab BBB in summer 2015. That old version predated anything having to do with accessing HDMI pins, so it was like HDMI pin control wasn't even supported.
+If that doesn't work, the other suggestion is to reinstall cdsteinkuehler's beaglebone-universal-io with the latest version, ensuring that "config-pin" get's overwritten with the latest version. It has been seen in the past that somehow we were running a version of config-pin predating 10/31/2014 even though the program was installed on the lab BBB in summer 2015. That old version predated anything having to do with accessing HDMI pins, so it was like HDMI pin control wasn't even supported. It's also import to check the path.
+
+    root@beaglebone:~/Installs/beaglebone-universal-io# make install
+    Installing file: cape-universal-00A0.dtbo
+    cp cape-universal-00A0.dtbo /lib/firmware/cape-universal-00A0.dtbo
+    Installing file: cape-universala-00A0.dtbo
+    ...
+    Installing config-pin utility
+    cp config-pin /usr/bin/
+    chmod +x /usr/bin/config-pin
+    root@beaglebone:~/Installs/beaglebone-universal-io# which config-pin
+    /usr/local/bin/config-pin
+
+In our case, we can see that even though the newest version installs the config-pin utility in /usr/bin/, a previous install left a config-pin utility in /usr/local/bin/, which has more precedence. We simply deleted the config-pin in /usr/local/bin.
