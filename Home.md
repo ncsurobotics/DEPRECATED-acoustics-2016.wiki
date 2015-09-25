@@ -117,4 +117,4 @@ If that doesn't work, the other suggestion is to reinstall cdsteinkuehler's beag
     /usr/bin/config-pin
 
 
-In our case, we can see that even though the newest version installs the config-pin utility in /usr/bin/, a previous install left a config-pin utility in /usr/local/bin/, which has more precedence. We simply deleted the config-pin in /usr/local/bin.
+In our case, we can see that even though the newest version installs the config-pin utility in /usr/bin/, a previous install left a config-pin utility in /usr/local/bin/, which has greater precedence by default on the BBB. We simply deleted the config-pin in /usr/local/bin.
