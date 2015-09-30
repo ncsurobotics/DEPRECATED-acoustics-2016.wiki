@@ -118,3 +118,16 @@ If that doesn't work, the other suggestion is to reinstall cdsteinkuehler's beag
 
 
 In our case, we can see that even though the newest version installs the config-pin utility in /usr/bin/, a previous install left a config-pin utility in /usr/local/bin/, which has greater precedence by default on the BBB. We simply deleted the config-pin in /usr/local/bin.
+
+###led_aging!!!
+You try to use apt-get to install something for the first time, and you get:
+
+    insserv: Starting led_aging.sh depends on rc.local and therefore on system facility `$all' which can not be true!
+    insserv: Starting led_aging.sh depends on rc.local and therefore on system facility `$all' which can not be true!
+    insserv: Starting led_aging.sh depends on rc.local and therefore on system facility `$all' which can not be true!
+    insserv: Starting led_aging.sh depends on rc.local and therefore on system facility `$all' which can not be true!
+    insserv: Starting led_aging.sh depends on rc.local and therefore on system facility `$all' which can not be true!
+    insserv: Starting led_aging.sh depends on rc.local and therefore on system facility `$all' which can not be true!
+    insserv: Starting led_aging.sh depends on rc.local and therefore on system facility `$all' which can not be true!
+
+Apparently, this is a problem you get on the new rev-C boards. A solution for this is found [here](https://groups.google.com/forum/#!topic/beagleboard/LPjCn4LEY2I).
